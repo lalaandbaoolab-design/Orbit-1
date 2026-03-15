@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit 1 - Anti-Gravity Runner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- UI Overlays -->
+        <div id="hud" class="hidden">
+            <div class="score-board">
+                <span class="label">SCORE</span>
+                <span id="score">0</span>
+            </div>
+            <div class="health-bar-container">
+                <div id="health-bar"></div>
+            </div>
+        </div>
+
+        <div id="main-menu" class="overlay active">
+            <h1 class="glitch" data-text="ORBIT 1">ORBIT 1</h1>
+            <p class="subtitle">Digital Land City</p>
+            <button id="start-btn" class="cyber-button">START RUN</button>
+            <div class="controls-info">
+                <p>Use [UP] and [DOWN] arrows or [W]/[S] to steer the Hover Car.</p>
+                <p>Avoid red obstacles. Collect blue artifacts.</p>
+            </div>
+        </div>
+
+        <div id="game-over" class="overlay hidden">
+            <h1 class="game-over-text">SYSTEM FAILURE</h1>
+            <div class="final-score">
+                <p>FINAL SCORE: <span id="final-score-value">0</span></p>
+            </div>
+            <button id="restart-btn" class="cyber-button">REBOOT SYSTEM</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
